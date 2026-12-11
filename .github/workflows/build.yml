@@ -18,9 +18,9 @@ jobs:
       contents: write
 
     env:
-      PLUGIN_DIR: plg_gridbox-integrations_customship
+      PLUGIN_DIR: plg_gridbox_integrations_customship
       MANIFEST: customship.xml
-      ZIP_NAME: plg_gridbox-integrations_customship.zip
+      ZIP_NAME: plg_gridbox_integrations_customship.zip
 
     steps:
       - name: Checkout Repository
