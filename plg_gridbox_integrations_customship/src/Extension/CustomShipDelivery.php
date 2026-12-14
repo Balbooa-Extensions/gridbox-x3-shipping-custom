@@ -15,7 +15,7 @@ class CustomShipDelivery extends AbstractDelivery
             <div class="ba-carrier-form-wrapper">
                 <div class="ba-carrier-form-field">
                     <label for="customship-address">Enter Your Address</label>
-                    <input type="text" id="customship-address" required>
+                    <input type="text" id="customship-address" maxlength="255" required>
                 </div>
                 <div class="ba-carrier-form-field">
                     <button type="button" id="apply-customship-address" class="ba-btn ba-btn-primary ba-btn-w-max">Apply</button>
