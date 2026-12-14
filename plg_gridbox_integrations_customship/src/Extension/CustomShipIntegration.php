@@ -7,6 +7,8 @@ defined('_JEXEC') or die;
 
 class CustomShipIntegration extends MultiFieldIntegration
 {
+    protected array $privateSettings = ['secret_key'];
+
     protected function getSettingsFields(): array
     {
         return [
