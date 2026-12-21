@@ -14,7 +14,7 @@ This repository contains a working sample carrier — **CustomShip** — that sh
 
 ## 📖 Developer Guide
 
-**Start here: [Custom Shipping Carrier Developer Guide](https://www.balbooa.com/docs/gridbox/developers/сustom-shipping-carrier)**
+**Start here: [Custom Shipping Carrier Developer Guide](https://www.balbooa.com/docs/gridbox/developers/custom-shipping-carrier)**
 
 <br>
 <br>
@@ -32,6 +32,6 @@ This repository contains a working sample carrier — **CustomShip** — that sh
 
 ## 📚 Resources
 
-* **[Custom Shipping Carrier Developer Guide](https://www.balbooa.com/docs/gridbox/developers/сustom-shipping-carrier)** — full guide with API reference
+* **[Custom Shipping Carrier Developer Guide](https://www.balbooa.com/docs/gridbox/developers/custom-shipping-carrier)** — full guide with API reference
 * **[Balbooa Joomla Gridbox](https://www.balbooa.com/gridbox)** — official product page
 * **[Contact Balbooa](https://www.balbooa.com/help/contacts)** — questions and support
